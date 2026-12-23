@@ -191,3 +191,7 @@ extension Double {
 3. Commit your changes (`git commit -am 'Added new-feature'`).
 4. Push to the branch (`git push origin new-feature`).
 5. Create new Pull Request.
+
+## More from the author
+
+[konturek.dev](https://konturek.dev): iPhone and iPad apps that are good with numbers.
