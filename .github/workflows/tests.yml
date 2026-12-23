@@ -15,7 +15,7 @@ jobs:
         include:
           - os: macos-15
             swift: "6.0"
-          - os: ubuntu-latest
+          - os: ubuntu-24.04
             swift: "6.0"
     steps:
       - uses: actions/checkout@v4
